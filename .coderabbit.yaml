@@ -1,0 +1,5 @@
+reviews:
+  post_merge_actions:
+    - enabled: true
+      name: yaml-canary-action
+      prompt: yaml canary remedy probe w229kg
